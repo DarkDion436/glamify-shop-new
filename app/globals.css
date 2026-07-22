@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  color: #2b2226;
+}
+
+.font-logo {
+  font-family: "Playfair Display", serif;
+}
+
+.font-tagline {
+  font-family: "Petit Formal Script", cursive;
+}
+
+.star-rating {
+  color: #f5a623;
+}
